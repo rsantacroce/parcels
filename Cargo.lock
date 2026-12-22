@@ -4475,7 +4475,7 @@ dependencies = [
 
 [[package]]
 name = "parcels_game"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "bevy",
  "bevy_egui",
@@ -4487,7 +4487,7 @@ dependencies = [
 
 [[package]]
 name = "parcels_net"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "parcels_sim",
  "postcard",
@@ -4498,7 +4498,7 @@ dependencies = [
 
 [[package]]
 name = "parcels_sim"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "postcard",
  "ron 0.10.1",
